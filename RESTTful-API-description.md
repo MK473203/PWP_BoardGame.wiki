@@ -111,8 +111,9 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
+The auxiliary service offers functionality to spectate other users' games in real time by periodically fetching a specific game's state and sending it to the spectating user's client.
 
+The client is a graphical user interface for playing and spectating games, which mainly uses HTTP methods to send and receive game states from the main API and the auxiliary service.
 
 
 ## Related work
