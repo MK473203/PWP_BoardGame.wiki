@@ -64,8 +64,6 @@ The BoardGame API is designed to serve as an interface for players to play a ser
 
 In addition to playing matches, the API also provides secondary functionality allowing users to spectate random ongoing matches, accessing essential data such as the current game state and player moves, updating them every time a player does a move and leaves the game.
 
-Other board games might be added on later time.
-
 ---
 
 
