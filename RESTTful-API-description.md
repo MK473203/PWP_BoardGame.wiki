@@ -127,9 +127,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 ---
 
-
-
-:pencil2: *Write your text here*
+One API we found to be similar to ours is the Lichess.org API. Lichess is an open-source chess website/server, where anyone can make a free account and play chess with people on the internet. The API allows users to 
 
 ---
 
