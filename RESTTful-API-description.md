@@ -91,7 +91,11 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-Users can request a game instance and play one turn. Players of a specific game instance are constantly changing, and same player can't be assigned to the same game two times in a row or ever to the opponent side. There are multiple game types, such as tic-tac-toe. Game instance states are stored in the database, along with user account information. Users have a name and are identified using unique ID numbers. User can request global player- and game statistics, such as average game length and turns played by users. Game instance states have information on who has played on which side of the board, the current board state, the id of the users who made the previous moves and move history.
+Users can request a game instance and play one turn. Players of a specific game instance are constantly changing, and same player can't be assigned to the same game two times in a row or ever to the opponent side. There are multiple game types, such as tic-tac-toe. Game instance states are stored in the database, along with user account information. Users have a name and are identified using unique ID numbers. User can request global player- and game statistics, such as average game length and turns played by users. Game instance states have information on who has played on which side of the board, the current board state, which player made the previous move, and move history.
+
+### Diagram of concept interactions:
+
+![BoardGameDiagram](https://github.com/MK473203/PWP_BoardGame/assets/71014372/f894f8c4-74a5-4666-878e-69f351e3ff78)
 
 ---
 
@@ -147,5 +151,4 @@ One client using this API is the [Berserk](https://github.com/lichess-org/berser
 |Writing API uses and Related work|Markus|3 hours| 
 |Writing overview and proofreading|Waltteri|2-3 hours| 
 |Research on related work and adding missing information |Antti| 2-3 hours| 
-|||| 
-|||| 
+|Writing main concepts and relations + diagram|Mikael|3 hours| 
