@@ -134,7 +134,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 One API we found to be similar to ours is the Lichess.org API. Lichess is an open-source chess website/server, where anyone can make a free account and play chess with people on the internet. Most users use the official Lichess.org server to play, but it is also possible to host your own server.
 
-The API allows users to interact with the server in various ways using standard HTTP methods like GET, PUT, POST and DELETE. Users can, among other things, use the API to send and receive chess moves, import and export games to analyze them and create tournaments. Requests and responses from the API use json to represent data. The API follows the REST principles because it uses resource-based URLs, the previously mentioned HTTP methods and the json data format to statelessly communicate with clients. [<strong>Tarkistakaa joku onko tää oikein päätelty. Se siis käyttää noita juttuja mutta en oo varma oonko selittäny oikein nuo REST vaatimukset t. Markus</strong>]
+The lischess.org API is an CRUD REST API. The API allows users to interact with the server in various ways using standard HTTP methods like GET, PUT, POST and DELETE. Users can, among other things, use the API to send and receive chess moves, import and export games to analyze them and create tournaments. Requests and responses from the API use json to represent data. The API follows the REST principles because it uses resource-based URLs, the previously mentioned HTTP methods and the json data format to statelessly communicate with clients. 
 
 One client using this API is the [Berserk](https://github.com/lichess-org/berserk) python library, which makes it easier to use the Lichess API in python scripts.
 
