@@ -146,6 +146,6 @@ One client using this API is the [Berserk](https://github.com/lichess-org/berser
 |:------: |:----------:|:----------------:|
 |Writing API uses and Related work|Markus|3 hours| 
 |Writing overview and proofreading|Waltteri|2-3 hours| 
-|||| 
+|Research on related work and adding missing information |Antti| 2-3| 
 |||| 
 |||| 
