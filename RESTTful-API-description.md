@@ -91,7 +91,7 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-Users can request a game instance and play one turn. Players of a specific game instance are constantly changing, and same player can't be assigned to the same game two times in a row or ever to the opponent side. There are multiple game types, such as tic-tac-toe. Game instance states are stored in the database, along with user account information. Users have a name and are identified using unique ID numbers. User can request global player- and game statistics, such as average game length and turns played by users.
+Users can request a game instance and play one turn. Players of a specific game instance are constantly changing, and same player can't be assigned to the same game two times in a row or ever to the opponent side. There are multiple game types, such as tic-tac-toe. Game instance states are stored in the database, along with user account information. Users have a name and are identified using unique ID numbers. User can request global player- and game statistics, such as average game length and turns played by users. Game instance states have information on who has played on which side of the board, the current board state, the id of the users who made the previous moves and move history.
 
 ---
 
