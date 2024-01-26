@@ -109,9 +109,11 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
+We will develop a desktop client and an auxiliary web service, which will make playing and spectating games easier for users (instead of sending messages through command line).
+
 The auxiliary service offers functionality to spectate other users' games in real time by periodically fetching a specific game's state and sending it to the spectating user's client.
 
-The client is a graphical user interface for playing and spectating games, which mainly uses HTTP methods to send and receive game states from the main API and the auxiliary service.
+The client is a basic graphical user interface for playing and spectating games, which uses HTTP methods to send and receive game states from the main API and the auxiliary service, which are then represented graphically to the user. The client only sends the moves players make to the main API, which in turn checks if the move is legal and then responds whether the move was played or not. The client also handles logging in and viewing various statistics.
 
 
 ## Related work
@@ -130,7 +132,11 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 ---
 
-One API we found to be similar to ours is the Lichess.org API. Lichess is an open-source chess website/server, where anyone can make a free account and play chess with people on the internet. The API allows users to 
+One API we found to be similar to ours is the Lichess.org API. Lichess is an open-source chess website/server, where anyone can make a free account and play chess with people on the internet. Most users use the official Lichess.org server to play, but it is also possible to host your own server.
+
+The API allows users to interact with the server in various ways using standard HTTP methods like GET, PUT, POST and DELETE. Users can, among other things, use the API to send and receive chess moves, import and export games to analyze them and create tournaments. Requests and responses from the API use json to represent data. The API follows the REST principles because it uses resource-based URLs, the previously mentioned HTTP methods and the json data format to statelessly communicate with clients. [<strong>Tarkistakaa joku onko tää oikein päätelty. Se siis käyttää noita juttuja mutta en oo varma oonko selittäny oikein nuo REST vaatimukset t. Markus</strong>]
+
+One client using this API is the [Berserk](https://github.com/lichess-org/berserk) python library, which makes it easier to use the Lichess API in python scripts.
 
 ---
 
@@ -138,7 +144,7 @@ One API we found to be similar to ours is the Lichess.org API. Lichess is an ope
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Writing API uses and Related work|Markus|3 hours| 
 |||| 
 |||| 
 |||| 
