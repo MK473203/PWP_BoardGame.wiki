@@ -60,10 +60,11 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-The Checkers game API is designed to serve as an interface for players to play a series of Checkers matches, allowing them to play one turn in each, before being moved to another. Main functionality enables the players to submit their move(s) for a single turn in randomly selected match. This is done by accessing game state, player information, and move validation so the moves are inside the rules. Optionally the number of turns played in a match can also be tracked.
+The BoardGame API is designed to serve as an interface for players to play a series of Checkers matches, allowing them to play one turn in each, before being moved to another. Main functionality enables the players to submit their move(s) for a single turn in randomly selected match. This is done by accessing game state, player information, and move validation so the moves are inside the rules. Optionally the number of turns played in a match can also be tracked.
 
 In addition to playing matches, the API also provides secondary functionality allowing users to spectate random ongoing matches, accessing essential data such as the current game state and player moves, updating them every time a player does a move and leaves the game.
 
+Other board games might be added on later time.
 
 ---
 
