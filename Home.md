@@ -1,6 +1,6 @@
 |**Programmable Web Project** <br/>   *Spring 2024*||
 |:--------------------------------------: |:----| 
-|**Group Number**|     |                        
+|**Group Number**|Online board game|                        
 |**Project title** |Online Board Game|                       
 |Author 1 name|Antti Korpi|                 
 |Author 2 name|Markus Komulainen|                
