@@ -140,7 +140,7 @@ One API we found to be similar to ours is the Lichess.org API. Lichess is an ope
 
 The lischess.org API is an CRUD REST API. The API allows users to interact with the server in various ways using standard HTTP methods like GET, PUT, POST and DELETE. Users can, among other things, use the API to send and receive chess moves, import and export games to analyze them and create tournaments. Requests and responses from the API use json to represent data. The API follows the REST principles because it uses resource-based URLs, the previously mentioned HTTP methods and the json data format to statelessly communicate with clients. 
 
-One client using this API is the [Berserk](https://github.com/lichess-org/berserk) python library, which makes it easier to use the Lichess API in python scripts.
+One client using this API is the [Berserk](https://github.com/lichess-org/berserk) python library, which makes it easier to use the Lichess API in python scripts by wrapping communication with the API into simpler python functions and datatypes. The overall functionality and naming scheme is still very similar to the web API. For example, making a move in a game can be done with a simple make_move(game_id, move)-command, instead of sending a POST request to the api endpoint `/api/board/game/{gameId}/move/{move}`.
 
 ---
 
@@ -163,4 +163,4 @@ One client using this API is the [Berserk](https://github.com/lichess-org/berser
     - Diagram should visualize our project's concepts and their relations, not the system's architecture or endpoints
 
 ### - Related work
-    - Client example should be more detailed
+    - Client example should be more detailed ✅
