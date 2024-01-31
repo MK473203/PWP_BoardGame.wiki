@@ -152,3 +152,15 @@ One client using this API is the [Berserk](https://github.com/lichess-org/berser
 |Writing overview and proofreading|Waltteri|2-3 hours| 
 |Research on related work and adding missing information |Antti| 2-3 hours| 
 |Writing main concepts and relations + diagram|Mikael|3 hours| 
+
+
+## Action points from meeting 1
+
+### - API Overview
+    - Add motivation for our project idea
+
+### - Main concepts
+    - Diagram should visualize our project's concepts and their relations, not the system's architecture or endpoints
+
+### - Related work
+    - Client example should be more detailed
