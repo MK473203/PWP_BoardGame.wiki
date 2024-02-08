@@ -86,7 +86,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ||||||| 
 ||||||| 
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+![Database diagram](https://github.com/MK473203/PWP_BoardGame/assets/10144210/cd542360-9cd1-49ca-8f7b-00a1b20970ac)
+
 
 ---
 
@@ -121,6 +122,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ---
 
 :pencil2: *You do not need to write anything in this section, just complete the implementation.*
+
+Done 👍
 
 ---
 
