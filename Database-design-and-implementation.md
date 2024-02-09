@@ -82,17 +82,17 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id (User)|Integer|||Unique, AutoIncrement|PrimaryKey| 
-|name|String||||| 
-|password|String||||| 
-|turnsPlayed|Integer|||Default = 0|| 
-|totaltime|Integer|||Default = 0|| 
-|gameHistory|Text|||Default=""|| 
-|id (Game)|Integer|||Unique, AutoIncrement|PrimaryKey|
-|type|Integer||||| 
-|isActive|Boolean|||Default = True|| 
-|state|Text|||||  
-|currentPlayer|Integer|||default = None, nullable = True|ForeignKey to id (User), on delete set null|  
+|id (User)|Integer|Numbers||Unique, AutoIncrement|PrimaryKey| 
+|name|String|Characters max length = 64|||| 
+|password|String|Characters max length = 64|||| 
+|turnsPlayed|Integer|Numbers||Default = 0|| 
+|totaltime|Integer|Numbers||Default = 0|| 
+|gameHistory|Text|Characters||Default=""|| 
+|id (Game)|Integer|Numbers||Unique, AutoIncrement|PrimaryKey|
+|type|Integer|Numbers|||| 
+|isActive|Boolean|True, False||Default = True|| 
+|state|Text|Characters||||  
+|currentPlayer|Integer|Numbers||default = None, nullable = True|ForeignKey to id (User), on delete set null|  
 |history|Text|||Default=""|| 
 
 ![Database diagram](https://github.com/MK473203/PWP_BoardGame/assets/10144210/cd542360-9cd1-49ca-8f7b-00a1b20970ac)
