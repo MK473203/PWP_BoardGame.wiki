@@ -82,18 +82,18 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id (User)|Integer|Numbers||Unique, AutoIncrement|PrimaryKey| 
-|name|String|Characters max length = 64|||| 
-|password|String|Characters max length = 64|||| 
-|turnsPlayed|Integer|Numbers||Default = 0|| 
-|totaltime|Integer|Numbers||Default = 0|| 
+|id (User)|Integer|Numbers|Id of user|Unique, AutoIncrement|PrimaryKey| 
+|name|String|Characters max length = 64|Name of user||| 
+|password|String|Characters max length = 64|Password for user (would be encoded in real product)||| 
+|turnsPlayed|Integer|Numbers|Total number or turns played|Default = 0|| 
+|totaltime|Integer|Numbers|Total amount of time taken on turns in seconds|Default = 0|| 
 |gameHistory|Text|Characters||Default=""|| 
-|id (Game)|Integer|Numbers||Unique, AutoIncrement|PrimaryKey|
-|type|Integer|Numbers|||| 
-|isActive|Boolean|True, False||Default = True|| 
-|state|Text|Characters||||  
-|currentPlayer|Integer|Numbers||default = None, nullable = True|ForeignKey to id (User), on delete set null|  
-|history|Text|||Default=""|| 
+|id (Game)|Integer|Numbers|Id of game|Unique, AutoIncrement|PrimaryKey|
+|type|Integer|Numbers|Type of game Ex. TicTacToe = 1||| 
+|isActive|Boolean|True, False|Whether the game is still ongoing or not|Default = True|| 
+|state|Text|Characters|State of the game board as a text representation Ex. TicTacToe at start = "---------"|||  
+|currentPlayer|Integer|Numbers|Id of current user whose turn it is|default = None, nullable = True|ForeignKey to id (User), on delete set null|  
+|history|Text|Characters||Default=""|| 
 
 ![Database diagram](https://github.com/MK473203/PWP_BoardGame/assets/10144210/cd542360-9cd1-49ca-8f7b-00a1b20970ac)
 
