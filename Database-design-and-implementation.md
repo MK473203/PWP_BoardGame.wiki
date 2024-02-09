@@ -82,9 +82,18 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|id (User)|Integer|||Unique, AutoIncrement|PrimaryKey| 
+|name|String||||| 
+|password|String||||| 
+|turnsPlayed|Integer|||Default = 0|| 
+|totaltime|Integer|||Default = 0|| 
+|gameHistory|Text|||Default=""|| 
+|id (Game)|Integer|||Unique, AutoIncrement|PrimaryKey|
+|type|Integer||||| 
+|isActive|Boolean|||Default = True|| 
+|state|Text|||||  
+|currentPlayer|Integer|||default = None, nullable = True|ForeignKey to id (User), on delete set null|  
+|history|Text|||Default=""|| 
 
 ![Database diagram](https://github.com/MK473203/PWP_BoardGame/assets/10144210/cd542360-9cd1-49ca-8f7b-00a1b20970ac)
 
