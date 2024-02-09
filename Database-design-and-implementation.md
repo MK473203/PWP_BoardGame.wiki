@@ -77,23 +77,34 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil2: *The table can have the following structure*
+## Model: User
+
+Stores user information and statistics.
+
+---
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id (User)|Integer|Numbers|Id of user|Unique, AutoIncrement|PrimaryKey| 
-|name|String|Characters max length = 64|Name of user||| 
-|password|String|Characters max length = 64|Password for user (would be encoded in real product)||| 
-|turnsPlayed|Integer|Numbers|Total number or turns played|Default = 0|| 
-|totaltime|Integer|Numbers|Total amount of time taken on turns in seconds|Default = 0|| 
-|gameHistory|Text|Characters||Default=""|| 
-|id (Game)|Integer|Numbers|Id of game|Unique, AutoIncrement|PrimaryKey|
-|type|Integer|Numbers|Type of game Ex. TicTacToe = 1||| 
+|id|Integer|Numbers||Unique, AutoIncrement|PrimaryKey| 
+|name|String|Characters max length = 64|||| 
+|password|String|Characters max length = 64|Password for user (would be encoded in a real product)||| 
+|turnsPlayed|Integer|Numbers|Total number of turns played|Default = 0|| 
+|totalTime|Integer|Numbers|Total amount of time taken on turns in seconds|Default = 0|| 
+|gameHistory|Text|Characters|List of game ids the user played in. Games that ended in a victory are marked separately.|Default=""|| 
+
+## Model: Game
+
+Stores all game instances, both ongoing and finished.
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|Integer|Numbers||Unique, AutoIncrement|PrimaryKey|
+|type|Integer|Numbers (currently only 1 possible value)|Type of game Ex. TicTacToe = 1||| 
 |isActive|Boolean|True, False|Whether the game is still ongoing or not|Default = True|| 
 |state|Text|Characters|State of the game board as a text representation Ex. TicTacToe at start = "---------"|||  
-|currentPlayer|Integer|Numbers|Id of current user whose turn it is|default = None, nullable = True|ForeignKey to id (User), on delete set null|  
-|history|Text|Characters||Default=""|| 
+|currentPlayer|Integer|Numbers|Id of current user whose turn it is|Default = Null, Nullable|ForeignKey to User.id, on delete set null|  
+|history|Text|Characters|List of user ids who played in this game + the move they played.|Default=""|| 
 
 ![Database diagram](https://github.com/MK473203/PWP_BoardGame/assets/10144210/cd542360-9cd1-49ca-8f7b-00a1b20970ac)
 
@@ -139,8 +150,8 @@ Done 👍
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Database design and implementation|Markus Komulainen|3 hours| 
+|Database design||| 
+|Database design||| 
+|Database design||| 
 |||| 
