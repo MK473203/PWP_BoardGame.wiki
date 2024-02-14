@@ -153,5 +153,5 @@ Done 👍
 |Database design and implementation|Markus Komulainen|3 hours| 
 |Database design and documentation|Antti Korpi|3 hours| 
 |Database design|Mikael Marin|3 hours| 
-|Database design||| 
+|Database design|Waltteri Rasila|3 hours| 
 |||| 
