@@ -155,3 +155,11 @@ Done 👍
 |Database design|Mikael Marin|3 hours| 
 |Database design|Waltteri Rasila|3 hours| 
 |||| 
+
+## Action points from meeting 2
+
+### - Overview
+    - Many-to-many mapping, to see all the games user has participated in
+    - Relationship between user id and game is missing(?)
+    - Add something like “all active games” -resource to get the required five.
+    - Create a table for GameType, which then can be used as a foreignkey in class Game.
