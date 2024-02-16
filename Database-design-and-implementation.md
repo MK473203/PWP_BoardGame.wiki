@@ -158,8 +158,9 @@ Done 👍
 
 ## Action points from meeting 2
 
-### - Overview
-    - Many-to-many mapping, to see all the games user has participated in
-    - Relationship between user id and game is missing(?)
-    - Add something like “all active games” -resource to get the required five.
-    - Create a table for GameType, which then can be used as a foreignkey in class Game.
+### Database design
+- gameHistory and history should be replaced with a many-to-many relationship between users and games.
+
+### Database implementation
+- Database population should be done with CLI commands (See Flask API Project Layout in Lovelace)
+- gameTypes should be moved to a table in the database.
