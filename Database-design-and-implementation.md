@@ -88,10 +88,9 @@ Stores user information and statistics.
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Integer|Numbers||Unique, AutoIncrement|PrimaryKey| 
 |name|String|Characters max length = 64|||| 
-|password|String|Characters max length = 64|Password for user (would be encoded in a real product)||| 
+|password|String|Characters max length = 64|||| 
 |turnsPlayed|Integer|Numbers|Total number of turns played|Default = 0|| 
 |totalTime|Integer|Numbers|Total amount of time taken on turns in seconds|Default = 0|| 
-|gameHistory|Text|Characters|List of game ids the user played in. Games that ended in a victory are marked separately.|Default=""|| 
 
 ## Model: Game
 
@@ -100,13 +99,34 @@ Stores all game instances, both ongoing and finished.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|Numbers||Unique, AutoIncrement|PrimaryKey|
-|type|Integer|Numbers (currently only 1 possible value)|Type of game Ex. TicTacToe = 1||| 
+|type|Integer|Numbers (currently only 1 possible value)|Type of game||ForeignKey to GameType.id, on delete cascade delete related games| 
 |isActive|Boolean|True, False|Whether the game is still ongoing or not|Default = True|| 
 |state|Text|Characters|State of the game board as a text representation Ex. TicTacToe at start = "---------"|||  
 |currentPlayer|Integer|Numbers|Id of current user whose turn it is|Default = Null, Nullable|ForeignKey to User.id, on delete set null|  
-|history|Text|Characters|List of user ids who played in this game + the move they played.|Default=""|| 
+|moveHistory|Blob|Binary data|List of moves that have been made|Default = Null, Nullable|| 
 
-![Database diagram](https://github.com/MK473203/PWP_BoardGame/assets/10144210/cd542360-9cd1-49ca-8f7b-00a1b20970ac)
+## Table: GamePlayers
+
+A junction table between Game and Users. Lists which games a player has been a part of and vice versa. Additionally stores the team/side the player played.
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|gameId|Integer|Numbers|||PrimaryKey, ForeignKey to Game.id, on delete set null|
+|playerId|Integer|Numbers|||PrimaryKey, ForeignKey to User.id, on delete set null|
+|team|Integer|Numbers|||| 
+
+## Model: GameTypes
+
+Stores game types that can be played with the api.
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|Integer|Numbers||Unique, AutoIncrement|PrimaryKey|
+|name|String|Characters max length = 64|Name of the game type||| 
+|defaultState|String|Characters max length = 64|The initial state for this game type implementation.||| 
+
+
+![Database diagram](https://github.com/MK473203/PWP_BoardGame/assets/10144210/fcb255eb-4038-42b4-83b4-1f452e2c7f7f)
 
 
 ---
@@ -166,3 +186,5 @@ Done 👍
 ### Database implementation
 - Database population should be done with CLI commands (See Flask API Project Layout in Lovelace)
 - gameTypes should be moved to a table in the database.
+- Avoid having to parse frequently accessed- or large quantity of information from strings.
+- Add a better way to track turns, that does not depend on large scale string parsing.
