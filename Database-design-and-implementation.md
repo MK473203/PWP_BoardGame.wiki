@@ -170,15 +170,13 @@ Done 👍
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Database design and implementation|Markus Komulainen|3 hours| 
+|Database design and implementation|Markus Komulainen|4 hours| 
 |Database design and documentation|Antti Korpi|3 hours| 
 |Database design|Mikael Marin|3 hours| 
 |Database design|Waltteri Rasila|3 hours| 
 |||| 
 
 ## Action points from meeting 2
-
-### Remember to update this wiki page (+ the graph image) and the README instructions after implementing these changes!!!
 
 ### Database design
 - gameHistory and history should be replaced with a many-to-many relationship between users and games.
