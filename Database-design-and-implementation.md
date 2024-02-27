@@ -87,7 +87,7 @@ Stores user information and statistics.
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Integer|Numbers||Unique, AutoIncrement|PrimaryKey| 
-|name|String|Characters max length = 64|||| 
+|name|String|Characters max length = 64||Unique|| 
 |password|String|Characters max length = 64|||| 
 |turnsPlayed|Integer|Numbers|Total number of turns played|Default = 0|| 
 |totalTime|Integer|Numbers|Total amount of time taken on turns in seconds|Default = 0|| 
