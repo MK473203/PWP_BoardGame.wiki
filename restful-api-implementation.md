@@ -248,7 +248,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Writing the wiki and coding converters and game resources|Antti Korpi|6 hours| 
-|||| 
+|Coding game logic|Mikael Marin|15 hours| 
 |||| 
 |||| 
 
