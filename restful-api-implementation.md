@@ -158,7 +158,7 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 Addressability: The addresses of the api are split into 3 branches Users, Games and Game types. Each one has a collection resource at the base address where you can query all of the items and make new ones. Each branch also has a Item section where you specify the id of the wanted Item you can then make changes to by adding the id at the end of the address. Finally there is the RandomGame resource which is under games and random and you need to add the id of the wanted game type as the last part of the address.
 
-Uniform interface: 
+Uniform interface: The get method is the most common method included in all resources which returns relevant information on the resource. For example [GET]/games/ returns a list of all games in the database. The post method is used in all collections to add wanted new items into the database. For example [POST]/games/ creates a new game into the database with a given type and starting player which must be given in the json request. The put method is used to update information in all Item resources. For example [PUT]/game_types/<int:game_type_id> will change either or both of the name and default state of an existing game type depending on if the name or defaultstate fields exist in the json request. Finally the delete method can be used on any Item resource to remove the wanted entry from the database by specifying the wanted id. For example [DELETE]/users/<int:user_id> will remove the user with the specified id from the database.
 
 ---
 
