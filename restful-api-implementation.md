@@ -56,8 +56,8 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|GameCollection|/games/|Resource is used to get a list of all games and create new games|GET/POST |GET/POST|
+|GameIten |/games/<int:game_id>|Resource is used to remove, update and retrieve info about a specific game|GET/PUT/DELETE|GET/PUT/DELETE|
 
 ---
 
