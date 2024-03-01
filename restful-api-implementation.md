@@ -189,7 +189,7 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+There are three URL parameters where a converter can be used but for one of them it wouldn't make the url any easier to understand. Gametype and users have converters so that names can be used in the url and games don't have a converter due to the only unique feature being the integer id. Making a converter for games would take more than 3 lines of code which is what is currently used to get the game object in all methods total for negligible gain.
 
 ---
 
