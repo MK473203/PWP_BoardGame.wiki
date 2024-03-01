@@ -56,8 +56,13 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|GameCollection|/games/|Resource is used to get a list of all games and create new games|GET/POST |GET/POST|
-|GameIten |/games/<int:game_id>|Resource is used to remove, update and retrieve info about a specific game|GET/PUT/DELETE|GET/PUT/DELETE|
+|GameCollection|/games/|Resource for handling games|GET/POST |GET/POST|
+|GameIten |/games/<int:game_id>|Resource for handling getting, updating and deleting existing game information.|GET/PUT/DELETE|GET/PUT/DELETE|
+|RandomGame|/games/random/<int:game_type>|Resource is used to retrieve a random active game without an active player|GET|GET|
+|GameTypeCollection|/game_types/|Resource for handling game types|GET/POST|GET/POST|
+|GameTypeItem|/game_types/<int:game_type_id>|Resource for handling getting, updating and deleting existing game type information.|GET/PUT/DELETE|GET/PUT/DELETE|
+|UserCollection|/users/|Resource for handling user creation. Admins can also get a list of all users.|GET/POST|GET/POST|
+|UserItem|/users/<int:user_id>|Resource for handling getting, updating and deleting existing user information.|GET/PUT/DELETE|GET/PUT/DELETE|
 
 ---
 
