@@ -156,7 +156,9 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+Addressability: The addresses of the api are split into 3 branches Users, Games and Game types. Each one has a collection resource at the base address where you can query all of the items and make new ones. Each branch also has a Item section where you specify the id of the wanted Item you can then make changes to by adding the id at the end of the address. Finally there is the RandomGame resource which is under games and random and you need to add the id of the wanted game type as the last part of the address.
+
+Uniform interface: 
 
 ---
 
