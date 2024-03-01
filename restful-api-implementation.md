@@ -247,7 +247,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Writing the wiki and coding converters and game resources|Antti Korpi|6 hours| 
 |||| 
 |||| 
 |||| 
