@@ -57,12 +57,12 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 |GameCollection|/games/|Resource for handling games|GET/POST |GET/POST|
-|GameIten |/games/<int:game_id>|Resource for handling getting, updating and deleting existing game information.|GET/PUT/DELETE|GET/PUT/DELETE|
-|RandomGame|/games/random/<int:game_type>|Resource is used to retrieve a random active game without an active player|GET|GET|
+|GameItem |/games/<int:game_id>|Resource for handling getting, updating and deleting game instance information.|GET/PUT/DELETE|GET/PUT/DELETE|
+|RandomGame|/games/random/<game_type:game_type>|Resource is used to retrieve a random active game without an active player|POST|POST|
 |GameTypeCollection|/game_types/|Resource for handling game types|GET/POST|GET/POST|
-|GameTypeItem|/game_types/<int:game_type_id>|Resource for handling getting, updating and deleting existing game type information.|GET/PUT/DELETE|GET/PUT/DELETE|
+|GameTypeItem|/game_types/<game_type:game_type>|Resource for handling getting, updating and deleting existing game type information.|GET/PUT/DELETE|GET/PUT/DELETE|
 |UserCollection|/users/|Resource for handling user creation. Admins can also get a list of all users.|GET/POST|GET/POST|
-|UserItem|/users/<int:user_id>|Resource for handling getting, updating and deleting existing user information.|GET/PUT/DELETE|GET/PUT/DELETE|
+|UserItem|/users/<user:user>|Resource for handling getting, updating and deleting existing user information.|GET/PUT/DELETE|GET/PUT/DELETE|
 
 ---
 
@@ -156,11 +156,11 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-Addressability: The addresses of the api are split into 3 branches Users, Games and Game types. Each one has a collection resource at the base address where you can query all of the items and make new ones. Each branch also has a Item section where you specify the id of the wanted Item you can then make changes to by adding the id at the end of the address. Finally there is the RandomGame resource which is under games and random and you need to add the id of the wanted game type as the last part of the address.
+Addressability: The addresses of the api are split into 3 branches Users, Games and Game types. Each one has a collection resource at the base address where you can query all of the items and make new ones. Each branch also has a Item section where you specify the id of the wanted Item you can then make changes to by adding the id at the end of the address. Finally there is the RandomGame resource which is under games and random and you need to add the name of the wanted game type as the last part of the address.
 
-Uniform interface: The get method is the most common method included in all resources which returns relevant information on the resource. For example [GET]/games/ returns a list of all games in the database. The post method is used in all collections to add wanted new items into the database. For example [POST]/games/ creates a new game into the database with a given type and starting player which must be given in the json request. The put method is used to update information in all Item resources. For example [PUT]/game_types/<int:game_type_id> will change either or both of the name and default state of an existing game type depending on if the name or defaultstate fields exist in the json request. Finally the delete method can be used on any Item resource to remove the wanted entry from the database by specifying the wanted id. For example [DELETE]/users/<int:user_id> will remove the user with the specified id from the database.
+Uniform interface: The get method is the most common method included in all resources which returns relevant information on the resource. For example [GET]/games/ returns a list of all games in the database. The post method is used in all collections to add wanted new items into the database. For example [POST]/games/ creates a new game into the database with a given type and starting player which must be given in the json request. The put method is used to update information in all Item resources. For example [PUT]/game_types/<game_type:game_type> will change either or both of the name and default state of an existing game type depending on if the name or defaultstate fields exist in the json request. Finally the delete method can be used on any Item resource to remove the wanted entry from the database by specifying the wanted id or name. For example [DELETE]/users/<user:user> will remove the user with the specified username from the database.
 
-Statelessness: None of the methods store any information about the application at any point and the application must submit any and all relevant information with each and every request. For example the server doesn't know which accounts are signed in since to make a request that requires authentication the user information of the user sending the request must be within the request itself so it will be checked every time a request is made.
+Statelessness: None of the methods store any information about the client at any point and the application must submit any and all relevant information with each and every request. For example the server doesn't know which accounts are signed in since to make a request that requires authentication the user information of the user sending the request must be within the request itself so it will be checked every time a request is made.
 
 ---
 
@@ -206,7 +206,9 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+Both User and GameType have a simple JSON schema that is used in the creation of said objects. Both have two required fields (name and either defaultState or password). As all of these columns are strings that have a character limit of 64 in the database, the schema validates the type and length of the required fields (the length of passwords are validated elsewhere alongside with other password requirements).
+
+Game has two different JSON schemas. One for users to make moves in their games and one for admins to (currently) override the currentPlayer field of game instances. The move making schema has two required fields, "move" and "moveTime". The "move" field is currently not restricted in any way, since the format of moves change depending on the game type. The "moveTime" field is only required to be an integer, as it signifies the amount of seconds the user took to make the move.
 
 ---
 
@@ -223,7 +225,9 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 ---
 
-:pencil2: *Write your text here*
+The following resource classes' GET methods use caching (timeout in parentheses): GameTypeCollection (None), GameTypeItem (None), UserCollection (15 min) and UserItem (5 min). The cache for game types does not not have a time limit since the information of game types will likely be changed very rarely. The cached results are manually cleared when game types are created, updated or deleted. User information caches do expire after some time, as this information is expected to change fairly frequently. UserItem cache is also manually cleared when an user updates or deletes their information.
+
+The rest of the GET methods (GameCollection and GameItem) do not use caching since their information changes way too frequently to gain any advantage from caching.
 
 ---
 
@@ -240,7 +244,9 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil2: *Write your text here*
+Most of the authentication for the API is done via basic username/password authentication. When an user is created by anyone with the POST method in /api/users/, the created username and password can be used as http header fields to use resources that require authentication. Current resource classes (and methods) that require this kind of login authentication are: UserItem (GET, PUT, DELETE), GameItem (PUT) and RandomGame (POST). Depending on the functionality these methods can either be accessed by any user (RandomGame) or just one specific user (others, since the data the method gives access to is 'owned' by a single user).
+
+The API also has a singular admin API key, which can be used to access the following Resource class methods: UserCollection (GET), GameCollection (POST), GameItem (PUT, DELETE), GameTypeCollection (POST), GameTypeItem (PUT, DELETE). This key will not be widely distributed, as it is only supposed to be in the hands of a few admin personnel. For them, the key can be given using any secure communication channel.
 
 ---
 
@@ -249,7 +255,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |:------: |:----------:|:----------------:|
 |Writing the wiki and coding converters and game resources|Antti Korpi|6 hours| 
 |Coding game logic|Mikael Marin|15 hours| 
-|||| 
+|Api resources, authentication, caching, extra stuff on wiki|Markus Komulainen|20 hours| 
 |||| 
 
 
