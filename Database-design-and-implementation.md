@@ -122,7 +122,7 @@ Stores game types that can be played with the api.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|Numbers||Unique, AutoIncrement|PrimaryKey|
-|name|String|Characters max length = 64|Name of the game type||| 
+|name|String|Characters max length = 64|Name of the game type|Unique|| 
 |defaultState|String|Characters max length = 64|The initial state for this game type implementation.||| 
 
 
