@@ -61,7 +61,7 @@ Include a state diagram of your application, with all the application states. Ea
 
 ---
 
-![Screenshot_256](https://github.com/MK473203/PWP_BoardGame/assets/10144210/12303385-a7ae-43ac-8d56-6b4cb2eb3451)
+![Screenshot_257](https://github.com/MK473203/PWP_BoardGame/assets/10144210/7bf2ca2a-f4ae-4255-93ac-3ccc8dc6cdfd)
 
 
 ---
