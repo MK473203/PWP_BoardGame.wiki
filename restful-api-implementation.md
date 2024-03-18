@@ -141,7 +141,7 @@ In this section it is your responsibility that your API handles requests correct
 
 Solved errors:
  - The GamePlayers table rows were changed to cascade delete when users or games were deleted, as setting them to null would cause rows to not be unique
-
+ - Tic-tac-toe input logic did not catch out-of-bounds values
 ---
 
 ## REST conformance
