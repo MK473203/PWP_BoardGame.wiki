@@ -256,6 +256,6 @@ The API also has a singular admin API key, which can be used to access the follo
 |Writing the wiki and coding converters and game resources|Antti Korpi|10 hours| 
 |Coding game logic|Mikael Marin|15 hours| 
 |Api resources, authentication, caching, extra stuff on wiki|Markus Komulainen|20 hours| 
-|||| 
+|Tests|Waltteri Rasila|10-15 hours| 
 
 
