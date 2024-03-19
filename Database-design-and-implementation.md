@@ -123,7 +123,7 @@ Stores game types that can be played with the api.
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|Numbers||Unique, AutoIncrement|PrimaryKey|
 |name|String|Characters max length = 64|Name of the game type|Unique|| 
-|defaultState|String|Characters max length = 64|The initial state for this game type implementation.||| 
+|defaultState|String|Characters max length = 256|The initial state for this game type implementation.||| 
 
 
 ![Database diagram](https://github.com/MK473203/PWP_BoardGame/assets/10144210/fcb255eb-4038-42b4-83b4-1f452e2c7f7f)
