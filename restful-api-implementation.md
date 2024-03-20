@@ -249,7 +249,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 Most of the authentication for the API is done via basic username/password authentication. When an user is created by anyone with the POST method in /api/users/, the created username and password can be used as http header fields to use resources that require authentication. Current resource classes (and methods) that require this kind of login authentication are: UserItem (GET, PUT, DELETE), GameItem (PUT) and RandomGame (POST). Depending on the functionality these methods can either be accessed by any user (RandomGame) or just one specific user (others, since the data the method gives access to is 'owned' by a single user).
 
-The API also has a singular admin API key, which can be used to access the following Resource class methods: UserCollection (GET), GameCollection (POST), GameItem (PUT, DELETE), GameTypeCollection (POST), GameTypeItem (PUT, DELETE). This key will not be widely distributed, as it is only supposed to be in the hands of a few admin personnel. For them, the key can be given using any secure communication channel.
+The API also has a singular admin API key, which can be used to access the following Resource class methods: GameCollection (POST), GameItem (PUT, DELETE), GameTypeCollection (POST), GameTypeItem (PUT, DELETE). This key will not be widely distributed, as it is only supposed to be in the hands of a few admin personnel. For them, the key can be given using any secure communication channel.
 
 ---
 
