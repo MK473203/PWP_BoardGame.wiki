@@ -138,8 +138,24 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 ---
 
-:pencil2: <em>Write your text here </em>
+We used the Mason hypermedia format, since it allows for easy navigation of our API for clients.
 
+Our custom link relations are (namespace boardgame):
+- games-all, users-all, gametypes-all
+  - Used for pointing to the three collections (GameCollection, UserCollection and GameTypeCollection). The IANA collection link relation can be used to point to these from an item of said collections, but the custom link relations are used to provide a way to move between the collections.
+- add-game, add-user, add-gametype
+  - Used to create new items for the previously mentioned collections. The IANA link relations do not contain applicable link relations for item creation.
+- get-random
+  - Used to get a random game instance of a given game type. Similar in idea to the item link relation, but since it is used to go from a game type to a random game instance, the item link relation does not fit well enough.
+- join-game
+  - Used to join a game instance as the current player. Similar to the IANA edit link relation, but since it modifies not only the game instance's information but the player's game history, it seems different enough to make it its own link relation. Also GameItem already has an edit link relation, which is currently used for uncommon admin-level modifications to game instances.
+- make-move
+  - Used to make a move in a game instance. Similar reasoning to join-game, but it modifies different fields in a game instance.
+- delete
+  - Used to delete an item from a collection. There isn't really anything applicable for this in the IANA link relations.
+
+
+Connectedness is achieved, since moving between collections and items is relatively simple and the one-way RandomGame -> JoinGame -> MoveCollection route can be exited into GameItem, from where it is again simple to continue API navigation.
 
 ---
 
