@@ -61,7 +61,7 @@ Include a state diagram of your application, with all the application states. Ea
 
 ---
 
-![Screenshot_259](https://github.com/MK473203/PWP_BoardGame/assets/10144210/31576896-ea06-459d-817c-a4e300bf94c3)
+![Screenshot_260](https://github.com/MK473203/PWP_BoardGame/assets/10144210/5107db24-f357-4e48-bb5a-010483e31453)
 
 ---
 ## Hypermedia implementation 
