@@ -201,7 +201,7 @@ For all resources you must cover:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Hypermedia implementation and tests|Markus Komulainen|15 h| 
 |||| 
 |||| 
 |||| 
