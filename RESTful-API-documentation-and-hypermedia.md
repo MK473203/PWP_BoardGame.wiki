@@ -205,5 +205,5 @@ The documentation can be found at the /apidocs/ endpoint
 |:------: |:----------:|:----------------:|
 |Hypermedia implementation and tests|Markus Komulainen|20 hours| 
 |Hypermedia implementation|Mikael Marin|10 hours| 
-|||| 
-|||| 
+|Documentation|Antti Korpi|10 hours| 
+|Documentation|Waltteri Rasila|10 hours| 
