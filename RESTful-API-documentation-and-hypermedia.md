@@ -195,7 +195,7 @@ For all resources you must cover:
 ---
 
 
-:pencil2: <em>Put the link to your API documentation here</em>
+The documentation can be found at the /apidocs/ endpoint
 
 
 ---
