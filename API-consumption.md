@@ -257,7 +257,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |||| 
-|||| 
+|Main client code and wiki sections|Mikael Marin|15 hours| 
 |||| 
 |||| 
 |||| 
