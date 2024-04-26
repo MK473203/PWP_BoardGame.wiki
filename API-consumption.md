@@ -112,7 +112,7 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 ---
 
-:pencil2: *Add your diagrams here*
+![untitled_page](https://github.com/MK473203/PWP_BoardGame/assets/71014372/f959b382-0a47-4a7c-ac8c-c9c562783f25)
 
 ---
 
@@ -131,8 +131,11 @@ Draw the screen workflow of your client (which are the possible screens that you
 </details>
 
 ---
+Every screen is accessible from every screen.
 
-:pencil2: *Add your diagrams here*
+Screen content changes based on user input, such as clicking a checkbox or board button. Logging in adds user statistics to profile page.
+
+![untitled_page](https://github.com/MK473203/PWP_BoardGame/assets/71014372/bf061c38-aecd-4357-b36c-bb610ca4e4b1)
 
 ## Client implementation
 
