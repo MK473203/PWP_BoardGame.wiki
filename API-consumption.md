@@ -61,7 +61,7 @@ You must provide a description of the application. You must clarify which are th
 ---
 Client gives users access to the online boardgame API, so that they can play tic-tac-toe and checkers with all other users.\
 Aim of the client is to be easy to use and understand, while being responsive and provide all needed information to the user. \
-One example of how this is achieved is the notification field on all tabs, that provides the user information on their input results. \
+One example of how this is achieved is the notification field on all tabs, that provides users information on their input results. \
 These properties, if achieved, create a user friendly experience and give the users a reason to keep using the app.
 
 Users can create or login to a persistent account, update it, view related statistics and change app settings on the profile tab. \
