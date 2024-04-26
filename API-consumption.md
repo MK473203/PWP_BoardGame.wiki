@@ -198,7 +198,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
-![Auxiliary API communication chart](https://github.com/MK473203/PWP_BoardGame/assets/71126361/164d431e-e15c-4629-b75d-c4a4a17433a7)
+![Auxiliary API communication chart](https://github.com/MK473203/PWP_BoardGame/assets/71126361/5752d8ba-3ac5-4acf-8ee8-109681ccfc88)
 
 ---
 
