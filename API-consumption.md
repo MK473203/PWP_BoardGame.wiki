@@ -198,9 +198,10 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
-![Auxiliary API communication diagram](https://prnt.sc/E_zKvCnMv_hc)
+![Auxiliary API communication chart](https://github.com/MK473203/PWP_BoardGame/assets/71126361/164d431e-e15c-4629-b75d-c4a4a17433a7)
 
 ---
+
 ## Auxiliary service implementation
 
 <details>
