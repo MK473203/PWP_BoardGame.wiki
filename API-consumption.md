@@ -198,7 +198,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
-:pencil2: *Put your diagram here*
+![auxillary api diagram](https://prnt.sc/E_zKvCnMv_hc)
 
 ---
 ## Auxiliary service implementation
