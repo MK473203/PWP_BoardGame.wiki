@@ -53,7 +53,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 ---
 
-:pencil2: *Write here your text*
+As the project code was partially changed multiple times during the course, a complete refactoring sweep would likely improve its efficiency and readability.
 
 ---
 
