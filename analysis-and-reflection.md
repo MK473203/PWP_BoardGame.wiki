@@ -55,6 +55,8 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 As the project code was partially changed multiple times during the course, a complete refactoring sweep would likely improve its efficiency and readability.
 
+Currently game logic can only be added/modified by modifying the source code. Because of this the ability to add/delete game types through the API has little use. Game type information could perhaps include certain fields which can be modified to change game logic (code as text or binary, function pointer-like approach, game types as their own APIs/web services etc.).
+
 ---
 
 ## Lessons learnt
@@ -72,11 +74,9 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
-:pencil2: *Write here your text*
+More thorough documentation (in code, system functionality plan documents etc.)
 
 ---
-
-
 
 ## Comments about the project
 <details>
