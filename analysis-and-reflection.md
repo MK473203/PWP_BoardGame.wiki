@@ -74,7 +74,8 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
-More thorough documentation (in code, system functionality plan documents etc.)
+More thorough documentation (in code, system functionality plan documents etc.) and planning. If we had had a more concise plan of the service before starting we cold have saved a decent amount of time. As mentioned above in the future work section we rewrote multiple parts of the project when our plans and their requirements shifted.
+Using modular swaggering instead of a large YAML file and a script that would automatically update the docstrings with hypermedia controls. Also writing the docstrings right after a function was made instead of at the end for all of them. This would have allowed for clearer code for sharing between the four of us and if we made a better plan as mentioned above we wouldn't need to adjust or rewrite the docstrings either.
 
 ---
 
@@ -93,7 +94,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-As the project grew, it was occasionally difficult to remember the specific functionality of each component, such as input/output templates. This problem was pronounced at times when the documentation was outdated.
+As the project grew, it was occasionally difficult to remember the specific functionality of each component, such as input/output templates. This problem was pronounced at times when the documentation was outdated. We attempted to use modular swaggering to document our project, but we couldn't manage to make it work. It only documented a single function automatically and could not read the rest of the docstrings for some reason. Instead we ended up manually pulling the response structures from each URL one at a time where hypermedia was used and the rest was written by hand.
 
 ---
 
