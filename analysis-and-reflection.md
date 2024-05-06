@@ -114,8 +114,11 @@ Make sincere comments about the course. How this course could be improved? What 
 </details>
 
 ---
-Hands-on exercises like the cheese maze and certification waiting are fun and informative. These should definitely be kept and possibly more added.\
+
+Hands-on exercises like the cheese maze and certification waiting are fun and informative. These should definitely be kept and possibly more added.
+
 There should be more incentive to read the extra chapters after exercises, or they should be more visible from within the exercises.
+
 ---
 
 ## Resources allocation
