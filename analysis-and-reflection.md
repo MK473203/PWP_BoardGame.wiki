@@ -116,7 +116,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 Hands-on exercises like the cheese maze and certification waiting are fun and informative. These should definitely be kept and possibly more added.
 
-There should be more incentive to read the extra chapters after exercises, or they should be more visible from within the exercises.
+There should be more incentive to read the extra chapters after exercises, or they should be more visible from within the exercises. Maybe the extra chapters could be included into the main chapter at the end under a large title of "optional reading material". It would lower the bar for starting to read it from a few clicks to none.
 
 ---
 
