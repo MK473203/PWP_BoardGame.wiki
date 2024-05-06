@@ -53,8 +53,6 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 ---
 
-
-
 :pencil2: *Write here your text*
 
 ---
@@ -74,8 +72,8 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
-
 :pencil2: *Write here your text*
+
 ---
 
 
@@ -95,7 +93,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+As the project grew, it was occasionally difficult to remember the specific functionality of each component, such as input/output templates. This problem was pronounced at times when the documentation was outdated.
 
 ---
 
