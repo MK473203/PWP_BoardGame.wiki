@@ -259,5 +259,5 @@ Provide a diagram that shows how the service communicates with other parts in th
 |||| 
 |Main client code and wiki sections|Mikael Marin|15 hours| 
 |Auxiliary service implementation|Markus Komulainen|10 hours| 
-|||| 
+|Auxiliary service and wiki for it|Antti Korpi| 4 hours| 
 |||| 
