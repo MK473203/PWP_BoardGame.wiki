@@ -128,5 +128,5 @@ There should be more incentive to read the extra chapters after exercises, or th
 |Writing|Markus Komulainen|1 hour| 
 |Writing|Mikael Marin|1 hour| 
 |Writing|Antti Korpi|1 hour| 
-|||| 
+|Writing|Waltteri Rasila|1 hour| 
 |||| 
